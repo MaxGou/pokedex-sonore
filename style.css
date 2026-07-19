@@ -444,19 +444,186 @@ h1 {
 ========================= */
 
 
+/* =========================
+   VERSION MOBILE
+========================= */
+
 @media(max-width:600px){
 
 
-    #reponses {
+    body {
 
-        grid-template-columns:1fr;
+        padding:10px;
+
+        align-items:flex-start;
 
     }
 
 
+
+    .pokedex {
+
+        width:100%;
+
+        padding:15px;
+
+        border-radius:20px;
+
+        border-width:4px;
+
+    }
+
+
+
     h1 {
 
-        font-size:28px;
+        font-size:26px;
+
+    }
+
+
+
+    .subtitle {
+
+        font-size:14px;
+
+        margin-bottom:10px;
+
+    }
+
+
+
+    .screen {
+
+
+        height:260px;
+
+        padding:15px;
+
+        border-width:5px;
+
+
+    }
+
+
+
+    .screen p {
+
+        font-size:18px;
+
+    }
+
+
+
+    #btnSon {
+
+
+        width:100%;
+
+        padding:15px;
+
+        font-size:18px;
+
+
+    }
+
+
+
+    #reponses {
+
+
+        grid-template-columns:1fr 1fr;
+
+        gap:10px;
+
+
+    }
+
+
+
+    #reponses button {
+
+
+        padding:10px;
+
+        font-size:16px;
+
+        border-radius:15px;
+
+
+    }
+
+
+
+    #reponses button img {
+
+
+        width:65px;
+
+        height:65px;
+
+
+    }
+
+
+
+    .solution img {
+
+
+        width:100px;
+
+        height:100px;
+
+
+    }
+
+
+
+    .solution p {
+
+
+        font-size:24px;
+
+
+    }
+
+
+
+    .solution h3 {
+
+
+        font-size:24px;
+
+
+    }
+
+
+
+    .scores {
+
+
+        margin-top:15px;
+
+
+    }
+
+
+
+    .scores div {
+
+
+        font-size:16px;
+
+
+    }
+
+
+
+    .scores strong {
+
+
+        font-size:30px;
+
 
     }
 
