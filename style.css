@@ -1,0 +1,556 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+/* =========================
+   PAGE
+========================= */
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+    radial-gradient(circle at top, #ffffff, #b8c6db);
+
+}
+
+
+
+/* =========================
+   BOITIER POKEDEX
+========================= */
+
+.pokedex {
+
+    width: 100%;
+
+    max-width: 650px;
+
+    background: #dc2626;
+
+    border-radius: 30px;
+
+    padding: 25px;
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,.35);
+
+    border: 5px solid #991b1b;
+
+}
+
+
+
+/* =========================
+   VOYANTS
+========================= */
+
+.leds {
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:15px;
+
+}
+
+
+.led {
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    border:2px solid white;
+
+}
+
+
+.blue {
+
+    width:45px;
+
+    height:45px;
+
+    background:#38bdf8;
+
+}
+
+
+.red {
+
+    background:#ef4444;
+
+}
+
+
+.yellow {
+
+    background:#facc15;
+
+}
+
+
+.green {
+
+    background:#22c55e;
+
+}
+
+
+
+/* =========================
+   TITRE
+========================= */
+
+h1 {
+
+    text-align:center;
+
+    color:white;
+
+    font-size:36px;
+
+    margin-bottom:5px;
+
+}
+
+
+.subtitle {
+
+    text-align:center;
+
+    color:#fee2e2;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* =========================
+   ECRAN
+========================= */
+
+.screen {
+
+    background:#111827;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border:8px solid #374151;
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:25px;
+
+
+    height:340px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+
+
+.screen p {
+
+    font-size:20px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* =========================
+   BOUTON SON
+========================= */
+
+#btnSon {
+
+
+    background:#facc15;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:15px 25px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+
+#btnSon:hover {
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* =========================
+   REPONSES
+========================= */
+
+
+#reponses {
+
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+
+}
+
+
+
+#reponses button {
+
+
+    background:#f8fafc;
+
+    border:none;
+
+    border-radius:20px;
+
+    padding:15px;
+
+
+    cursor:pointer;
+
+
+    font-size:20px;
+
+    font-weight:bold;
+
+
+    box-shadow:
+
+    0 5px 10px rgba(0,0,0,.25);
+
+
+    transition:.2s;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+
+}
+
+
+
+#reponses button:hover {
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+#reponses button img {
+
+
+    width:90px;
+
+    height:90px;
+
+    image-rendering:pixelated;
+
+
+}
+
+
+
+#reponses button span {
+
+    margin-top:10px;
+
+}
+
+
+
+
+#reponses button:disabled {
+
+    cursor:default;
+
+}
+
+
+
+
+.bonne {
+
+    background:#22c55e !important;
+
+    color:white;
+
+}
+
+
+
+.mauvaise {
+
+    background:#ef4444 !important;
+
+    color:white;
+
+}
+
+
+
+/* =========================
+   SOLUTION
+========================= */
+
+
+#resultat {
+
+
+    text-align:center;
+
+    color:white;
+
+    margin-top:25px;
+
+    font-size:24px;
+
+}
+
+
+
+.solution img {
+
+    width:120px;
+
+    height:120px;
+
+    image-rendering:pixelated;
+
+}
+
+
+
+.solution h3 {
+
+    font-size:32px;
+
+}
+
+
+
+/* =========================
+   SCORES
+========================= */
+
+
+.scores {
+
+
+    margin-top:25px;
+
+
+    display:flex;
+
+    justify-content:space-around;
+
+
+    color:white;
+
+
+}
+
+
+
+.scores div {
+
+
+    text-align:center;
+
+    font-size:20px;
+
+
+}
+
+
+
+.scores strong {
+
+
+    display:block;
+
+    font-size:40px;
+
+
+}
+
+
+
+/* =========================
+   MOBILE
+========================= */
+
+
+@media(max-width:600px){
+
+
+    #reponses {
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    h1 {
+
+        font-size:28px;
+
+    }
+
+
+}
+
+/* =========================
+   REVELATION POKEDEX
+========================= */
+
+
+#solutionEcran {
+
+    margin-top:20px;
+
+}
+
+
+.solution {
+
+    animation:
+    apparition .5s ease;
+
+}
+
+
+
+.solution p {
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    color:#facc15;
+
+}
+
+
+
+.solution img {
+
+    width:160px;
+
+    height:160px;
+
+    image-rendering:pixelated;
+
+}
+
+
+
+@keyframes apparition {
+
+
+    from {
+
+        transform:scale(.5);
+
+        opacity:0;
+
+    }
+
+
+    to {
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* =========================
+   ETATS DE L'ECRAN
+========================= */
+
+
+.screen {
+
+    transition: background-color .3s;
+
+}
+
+
+.screen.correct {
+
+    background:#166534;
+
+}
+
+
+.screen.incorrect {
+
+    background:#991b1b;
+
+}

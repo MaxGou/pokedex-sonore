@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokédex Sonore</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="pokedex">
+
+
+    <div class="leds">
+
+        <span class="led blue"></span>
+
+        <span class="led red"></span>
+
+        <span class="led yellow"></span>
+
+        <span class="led green"></span>
+
+    </div>
+
+
+
+    <h1>🎵 Pokédex Sonore</h1>
+
+
+    <p class="subtitle">
+        Le quiz des cris Pokémon
+    </p>
+
+
+
+    <div class="screen">
+
+
+    <p id="message">
+        Quel est ce Pokémon ?
+    </p>
+
+
+    <button id="btnSon" onclick="jouerCri()">
+        🔊 Réécouter le cri
+    </button>
+
+
+    <div id="solutionEcran"></div>
+
+
+</div>
+
+
+
+
+    <div id="reponses"></div>
+
+
+
+
+    <div id="resultat"></div>
+
+
+
+
+    <div class="scores">
+
+
+        <div>
+            🔥 Série
+            <strong id="serie">0</strong>
+        </div>
+
+
+        <div>
+            🏆 Record
+            <strong id="record">0</strong>
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

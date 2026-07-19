@@ -1,0 +1,757 @@
+[
+  {
+    "id": "001",
+    "nom": "Bulbizarre",
+    "cri": "audio/001.wav"
+  },
+  {
+    "id": "002",
+    "nom": "Herbizarre",
+    "cri": "audio/002.wav"
+  },
+  {
+    "id": "003",
+    "nom": "Florizarre",
+    "cri": "audio/003.wav"
+  },
+  {
+    "id": "004",
+    "nom": "Salamèche",
+    "cri": "audio/004.wav"
+  },
+  {
+    "id": "005",
+    "nom": "Reptincel",
+    "cri": "audio/005.wav"
+  },
+  {
+    "id": "006",
+    "nom": "Dracaufeu",
+    "cri": "audio/006.wav"
+  },
+  {
+    "id": "007",
+    "nom": "Carapuce",
+    "cri": "audio/007.wav"
+  },
+  {
+    "id": "008",
+    "nom": "Carabaffe",
+    "cri": "audio/008.wav"
+  },
+  {
+    "id": "009",
+    "nom": "Tortank",
+    "cri": "audio/009.wav"
+  },
+  {
+    "id": "010",
+    "nom": "Chenipan",
+    "cri": "audio/010.wav"
+  },
+  {
+    "id": "011",
+    "nom": "Chrysacier",
+    "cri": "audio/011.wav"
+  },
+  {
+    "id": "012",
+    "nom": "Papilusion",
+    "cri": "audio/012.wav"
+  },
+  {
+    "id": "013",
+    "nom": "Aspicot",
+    "cri": "audio/013.wav"
+  },
+  {
+    "id": "014",
+    "nom": "Coconfort",
+    "cri": "audio/014.wav"
+  },
+  {
+    "id": "015",
+    "nom": "Dardargnan",
+    "cri": "audio/015.wav"
+  },
+  {
+    "id": "016",
+    "nom": "Roucool",
+    "cri": "audio/016.wav"
+  },
+  {
+    "id": "017",
+    "nom": "Roucoups",
+    "cri": "audio/017.wav"
+  },
+  {
+    "id": "018",
+    "nom": "Roucarnage",
+    "cri": "audio/018.wav"
+  },
+  {
+    "id": "019",
+    "nom": "Rattata",
+    "cri": "audio/019.wav"
+  },
+  {
+    "id": "020",
+    "nom": "Rattatac",
+    "cri": "audio/020.wav"
+  },
+  {
+    "id": "021",
+    "nom": "Piafabec",
+    "cri": "audio/021.wav"
+  },
+  {
+    "id": "022",
+    "nom": "Rapasdepic",
+    "cri": "audio/022.wav"
+  },
+  {
+    "id": "023",
+    "nom": "Abo",
+    "cri": "audio/023.wav"
+  },
+  {
+    "id": "024",
+    "nom": "Arbok",
+    "cri": "audio/024.wav"
+  },
+  {
+    "id": "025",
+    "nom": "Pikachu",
+    "cri": "audio/025.wav"
+  },
+  {
+    "id": "026",
+    "nom": "Raichu",
+    "cri": "audio/026.wav"
+  },
+  {
+    "id": "027",
+    "nom": "Sabelette",
+    "cri": "audio/027.wav"
+  },
+  {
+    "id": "028",
+    "nom": "Sablaireau",
+    "cri": "audio/028.wav"
+  },
+  {
+    "id": "029",
+    "nom": "Nidoran♀",
+    "cri": "audio/029.wav"
+  },
+  {
+    "id": "030",
+    "nom": "Nidorina",
+    "cri": "audio/030.wav"
+  },
+  {
+    "id": "031",
+    "nom": "Nidoqueen",
+    "cri": "audio/031.wav"
+  },
+  {
+    "id": "032",
+    "nom": "Nidoran♂",
+    "cri": "audio/032.wav"
+  },
+  {
+    "id": "033",
+    "nom": "Nidorino",
+    "cri": "audio/033.wav"
+  },
+  {
+    "id": "034",
+    "nom": "Nidoking",
+    "cri": "audio/034.wav"
+  },
+  {
+    "id": "035",
+    "nom": "Mélofée",
+    "cri": "audio/035.wav"
+  },
+  {
+    "id": "036",
+    "nom": "Mélodelfe",
+    "cri": "audio/036.wav"
+  },
+  {
+    "id": "037",
+    "nom": "Goupix",
+    "cri": "audio/037.wav"
+  },
+  {
+    "id": "038",
+    "nom": "Feunard",
+    "cri": "audio/038.wav"
+  },
+  {
+    "id": "039",
+    "nom": "Rondoudou",
+    "cri": "audio/039.wav"
+  },
+  {
+    "id": "040",
+    "nom": "Grodoudou",
+    "cri": "audio/040.wav"
+  },
+  {
+    "id": "041",
+    "nom": "Nosferapti",
+    "cri": "audio/041.wav"
+  },
+  {
+    "id": "042",
+    "nom": "Nosferalto",
+    "cri": "audio/042.wav"
+  },
+  {
+    "id": "043",
+    "nom": "Mystherbe",
+    "cri": "audio/043.wav"
+  },
+  {
+    "id": "044",
+    "nom": "Ortide",
+    "cri": "audio/044.wav"
+  },
+  {
+    "id": "045",
+    "nom": "Rafflesia",
+    "cri": "audio/045.wav"
+  },
+  {
+    "id": "046",
+    "nom": "Paras",
+    "cri": "audio/046.wav"
+  },
+  {
+    "id": "047",
+    "nom": "Parasect",
+    "cri": "audio/047.wav"
+  },
+  {
+    "id": "048",
+    "nom": "Mimitoss",
+    "cri": "audio/048.wav"
+  },
+  {
+    "id": "049",
+    "nom": "Aéromite",
+    "cri": "audio/049.wav"
+  },
+  {
+    "id": "050",
+    "nom": "Taupiqueur",
+    "cri": "audio/050.wav"
+  },
+  {
+    "id": "051",
+    "nom": "Triopikeur",
+    "cri": "audio/051.wav"
+  },
+  {
+    "id": "052",
+    "nom": "Miaouss",
+    "cri": "audio/052.wav"
+  },
+  {
+    "id": "053",
+    "nom": "Persian",
+    "cri": "audio/053.wav"
+  },
+  {
+    "id": "054",
+    "nom": "Psykokwak",
+    "cri": "audio/054.wav"
+  },
+  {
+    "id": "055",
+    "nom": "Akwakwak",
+    "cri": "audio/055.wav"
+  },
+  {
+    "id": "056",
+    "nom": "Férosinge",
+    "cri": "audio/056.wav"
+  },
+  {
+    "id": "057",
+    "nom": "Colossinge",
+    "cri": "audio/057.wav"
+  },
+  {
+    "id": "058",
+    "nom": "Caninos",
+    "cri": "audio/058.wav"
+  },
+  {
+    "id": "059",
+    "nom": "Arcanin",
+    "cri": "audio/059.wav"
+  },
+  {
+    "id": "060",
+    "nom": "Ptitard",
+    "cri": "audio/060.wav"
+  },
+  {
+    "id": "061",
+    "nom": "Têtarte",
+    "cri": "audio/061.wav"
+  },
+  {
+    "id": "062",
+    "nom": "Tartard",
+    "cri": "audio/062.wav"
+  },
+  {
+    "id": "063",
+    "nom": "Abra",
+    "cri": "audio/063.wav"
+  },
+  {
+    "id": "064",
+    "nom": "Kadabra",
+    "cri": "audio/064.wav"
+  },
+  {
+    "id": "065",
+    "nom": "Alakazam",
+    "cri": "audio/065.wav"
+  },
+  {
+    "id": "066",
+    "nom": "Machoc",
+    "cri": "audio/066.wav"
+  },
+  {
+    "id": "067",
+    "nom": "Machopeur",
+    "cri": "audio/067.wav"
+  },
+  {
+    "id": "068",
+    "nom": "Mackogneur",
+    "cri": "audio/068.wav"
+  },
+  {
+    "id": "069",
+    "nom": "Chétiflor",
+    "cri": "audio/069.wav"
+  },
+  {
+    "id": "070",
+    "nom": "Boustiflor",
+    "cri": "audio/070.wav"
+  },
+  {
+    "id": "071",
+    "nom": "Empiflor",
+    "cri": "audio/071.wav"
+  },
+  {
+    "id": "072",
+    "nom": "Tentacool",
+    "cri": "audio/072.wav"
+  },
+  {
+    "id": "073",
+    "nom": "Tentacruel",
+    "cri": "audio/073.wav"
+  },
+  {
+    "id": "074",
+    "nom": "Racaillou",
+    "cri": "audio/074.wav"
+  },
+  {
+    "id": "075",
+    "nom": "Gravalanch",
+    "cri": "audio/075.wav"
+  },
+  {
+    "id": "076",
+    "nom": "Grolem",
+    "cri": "audio/076.wav"
+  },
+  {
+    "id": "077",
+    "nom": "Ponyta",
+    "cri": "audio/077.wav"
+  },
+  {
+    "id": "078",
+    "nom": "Galopa",
+    "cri": "audio/078.wav"
+  },
+  {
+    "id": "079",
+    "nom": "Ramoloss",
+    "cri": "audio/079.wav"
+  },
+  {
+    "id": "080",
+    "nom": "Flagadoss",
+    "cri": "audio/080.wav"
+  },
+  {
+    "id": "081",
+    "nom": "Magnéti",
+    "cri": "audio/081.wav"
+  },
+  {
+    "id": "082",
+    "nom": "Magnéton",
+    "cri": "audio/082.wav"
+  },
+  {
+    "id": "083",
+    "nom": "Canarticho",
+    "cri": "audio/083.wav"
+  },
+  {
+    "id": "084",
+    "nom": "Doduo",
+    "cri": "audio/084.wav"
+  },
+  {
+    "id": "085",
+    "nom": "Dodrio",
+    "cri": "audio/085.wav"
+  },
+  {
+    "id": "086",
+    "nom": "Otaria",
+    "cri": "audio/086.wav"
+  },
+  {
+    "id": "087",
+    "nom": "Lamantine",
+    "cri": "audio/087.wav"
+  },
+  {
+    "id": "088",
+    "nom": "Tadmorv",
+    "cri": "audio/088.wav"
+  },
+  {
+    "id": "089",
+    "nom": "Grotadmorv",
+    "cri": "audio/089.wav"
+  },
+  {
+    "id": "090",
+    "nom": "Kokiyas",
+    "cri": "audio/090.wav"
+  },
+  {
+    "id": "091",
+    "nom": "Crustabri",
+    "cri": "audio/091.wav"
+  },
+  {
+    "id": "092",
+    "nom": "Fantominus",
+    "cri": "audio/092.wav"
+  },
+  {
+    "id": "093",
+    "nom": "Spectrum",
+    "cri": "audio/093.wav"
+  },
+  {
+    "id": "094",
+    "nom": "Ectoplasma",
+    "cri": "audio/094.wav"
+  },
+  {
+    "id": "095",
+    "nom": "Onix",
+    "cri": "audio/095.wav"
+  },
+  {
+    "id": "096",
+    "nom": "Soporifik",
+    "cri": "audio/096.wav"
+  },
+  {
+    "id": "097",
+    "nom": "Hypnomade",
+    "cri": "audio/097.wav"
+  },
+  {
+    "id": "098",
+    "nom": "Krabby",
+    "cri": "audio/098.wav"
+  },
+  {
+    "id": "099",
+    "nom": "Krabboss",
+    "cri": "audio/099.wav"
+  },
+  {
+    "id": "100",
+    "nom": "Voltorbe",
+    "cri": "audio/100.wav"
+  },
+  {
+    "id": "101",
+    "nom": "Électrode",
+    "cri": "audio/101.wav"
+  },
+  {
+    "id": "102",
+    "nom": "Noeunoeuf",
+    "cri": "audio/102.wav"
+  },
+  {
+    "id": "103",
+    "nom": "Noadkoko",
+    "cri": "audio/103.wav"
+  },
+  {
+    "id": "104",
+    "nom": "Oselet",
+    "cri": "audio/104.wav"
+  },
+  {
+    "id": "105",
+    "nom": "Ossatueur",
+    "cri": "audio/105.wav"
+  },
+  {
+    "id": "106",
+    "nom": "Kicklee",
+    "cri": "audio/106.wav"
+  },
+  {
+    "id": "107",
+    "nom": "Tygnon",
+    "cri": "audio/107.wav"
+  },
+  {
+    "id": "108",
+    "nom": "Excelangue",
+    "cri": "audio/108.wav"
+  },
+  {
+    "id": "109",
+    "nom": "Smogo",
+    "cri": "audio/109.wav"
+  },
+  {
+    "id": "110",
+    "nom": "Smogogo",
+    "cri": "audio/110.wav"
+  },
+  {
+    "id": "111",
+    "nom": "Rhinocorne",
+    "cri": "audio/111.wav"
+  },
+  {
+    "id": "112",
+    "nom": "Rhinoféros",
+    "cri": "audio/112.wav"
+  },
+  {
+    "id": "113",
+    "nom": "Leveinard",
+    "cri": "audio/113.wav"
+  },
+  {
+    "id": "114",
+    "nom": "Saquedeneu",
+    "cri": "audio/114.wav"
+  },
+  {
+    "id": "115",
+    "nom": "Kangourex",
+    "cri": "audio/115.wav"
+  },
+  {
+    "id": "116",
+    "nom": "Hypotrempe",
+    "cri": "audio/116.wav"
+  },
+  {
+    "id": "117",
+    "nom": "Hypocéan",
+    "cri": "audio/117.wav"
+  },
+  {
+    "id": "118",
+    "nom": "Poissirène",
+    "cri": "audio/118.wav"
+  },
+  {
+    "id": "119",
+    "nom": "Poissoroy",
+    "cri": "audio/119.wav"
+  },
+  {
+    "id": "120",
+    "nom": "Stari",
+    "cri": "audio/120.wav"
+  },
+  {
+    "id": "121",
+    "nom": "Staross",
+    "cri": "audio/121.wav"
+  },
+  {
+    "id": "122",
+    "nom": "M. Mime",
+    "cri": "audio/122.wav"
+  },
+  {
+    "id": "123",
+    "nom": "Insécateur",
+    "cri": "audio/123.wav"
+  },
+  {
+    "id": "124",
+    "nom": "Lippoutou",
+    "cri": "audio/124.wav"
+  },
+  {
+    "id": "125",
+    "nom": "Élektek",
+    "cri": "audio/125.wav"
+  },
+  {
+    "id": "126",
+    "nom": "Magmar",
+    "cri": "audio/126.wav"
+  },
+  {
+    "id": "127",
+    "nom": "Scarabrute",
+    "cri": "audio/127.wav"
+  },
+  {
+    "id": "128",
+    "nom": "Tauros",
+    "cri": "audio/128.wav"
+  },
+  {
+    "id": "129",
+    "nom": "Magicarde",
+    "cri": "audio/129.wav"
+  },
+  {
+    "id": "130",
+    "nom": "Léviator",
+    "cri": "audio/130.wav"
+  },
+  {
+    "id": "131",
+    "nom": "Lokhlass",
+    "cri": "audio/131.wav"
+  },
+  {
+    "id": "132",
+    "nom": "Métamorph",
+    "cri": "audio/132.wav"
+  },
+  {
+    "id": "133",
+    "nom": "Évoli",
+    "cri": "audio/133.wav"
+  },
+  {
+    "id": "134",
+    "nom": "Aquali",
+    "cri": "audio/134.wav"
+  },
+  {
+    "id": "135",
+    "nom": "Voltali",
+    "cri": "audio/135.wav"
+  },
+  {
+    "id": "136",
+    "nom": "Pyroli",
+    "cri": "audio/136.wav"
+  },
+  {
+    "id": "137",
+    "nom": "Porygon",
+    "cri": "audio/137.wav"
+  },
+  {
+    "id": "138",
+    "nom": "Amonita",
+    "cri": "audio/138.wav"
+  },
+  {
+    "id": "139",
+    "nom": "Amonistar",
+    "cri": "audio/139.wav"
+  },
+  {
+    "id": "140",
+    "nom": "Kabuto",
+    "cri": "audio/140.wav"
+  },
+  {
+    "id": "141",
+    "nom": "Kabutops",
+    "cri": "audio/141.wav"
+  },
+  {
+    "id": "142",
+    "nom": "Ptéra",
+    "cri": "audio/142.wav"
+  },
+  {
+    "id": "143",
+    "nom": "Ronflex",
+    "cri": "audio/143.wav"
+  },
+  {
+    "id": "144",
+    "nom": "Artikodin",
+    "cri": "audio/144.wav"
+  },
+  {
+    "id": "145",
+    "nom": "Électhor",
+    "cri": "audio/145.wav"
+  },
+  {
+    "id": "146",
+    "nom": "Sulfura",
+    "cri": "audio/146.wav"
+  },
+  {
+    "id": "147",
+    "nom": "Minidraco",
+    "cri": "audio/147.wav"
+  },
+  {
+    "id": "148",
+    "nom": "Draco",
+    "cri": "audio/148.wav"
+  },
+  {
+    "id": "149",
+    "nom": "Dracolosse",
+    "cri": "audio/149.wav"
+  },
+  {
+    "id": "150",
+    "nom": "Mewtwo",
+    "cri": "audio/150.wav"
+  },
+  {
+    "id": "151",
+    "nom": "Mew",
+    "cri": "audio/151.wav"
+  }
+]
